@@ -1,0 +1,30 @@
+# Environments
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Credentials
+app/core/cred.json
+cred.json
+*.pem
+*.key
+
+# Docker
+.dockerignore
+
+# Testing
+.pytest_cache/
+
+deploy_backend_temp.ps1
+deploy_frontend_temp.ps1
+deploy.ps1
+
+*.md
+/data
